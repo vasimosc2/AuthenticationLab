@@ -1,0 +1,28 @@
+nov. 04, 2022 9:02:07 P. M. server.PrintServant logIn
+WARNING: There was a failed log in attempt from user test
+nov. 04, 2022 9:02:18 P. M. server.PrintServant logIn
+INFO: test logged in successfully
+nov. 04, 2022 9:04:06 P. M. server.PrintServant print
+INFO: Filename "Reasons why data security is fun (0 pages)" added to the job queue
+nov. 04, 2022 9:04:26 P. M. server.PrintServant print
+INFO: Filename "Data security for dummies" added to the job queue
+nov. 04, 2022 9:05:02 P. M. server.PrintServant print
+INFO: Filename "Learn JAVA in 10 minutes" added to the job queue
+nov. 04, 2022 9:05:15 P. M. server.PrintServant queue
+INFO: Displayed the job queue of printer p2
+nov. 04, 2022 9:05:20 P. M. server.PrintServant queue
+INFO: Displayed the job queue of printer p1
+nov. 04, 2022 9:05:49 P. M. server.PrintServant topQueue
+INFO: Job 2 moved to the top of the queue in printerp1
+nov. 04, 2022 9:06:09 P. M. server.PrintServant stop
+INFO: The printer server has been stopped
+nov. 04, 2022 9:06:09 P. M. server.PrintServant restart
+INFO: All the queues have been cleared
+nov. 04, 2022 9:06:09 P. M. server.PrintServant start
+INFO: The printer server has been started
+nov. 04, 2022 9:06:15 P. M. server.PrintServant queue
+INFO: Displayed the job queue of printer p1
+nov. 04, 2022 9:06:23 P. M. server.PrintServant status
+INFO: Displayed the status of the printer p1
+nov. 04, 2022 9:06:40 P. M. server.PrintServant logOut
+INFO: test logged out successfully
